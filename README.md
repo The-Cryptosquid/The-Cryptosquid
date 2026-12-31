@@ -1,5 +1,18 @@
 # Cryptosquid
 
+## Contact
+
+- **X:** [@The_Cryptosquid](https://x.com/The_Cryptosquid)
+- **Nostr:** [Cryptosquid](https://njump.me/nprofile1qy88wumn8ghj7mn0wvhxcmmv9uq3xamnwvaz7tmsw4e8qmr9wpskwtn9wvhsqg9dc5fhl8u85v7p7frpxj0uk7j6fcjme43s2p56x9uwjejtz4fxrys8gruf)
+- **Keybase:** [cryptosquid](https://keybase.io/cryptosquid)
+
+## Donations
+
+If my work is useful to you, you can support it with Bitcoin:
+
+- **PayNym:** [+equalspeaker60](https://paynym.rs/+equalspeaker60)
+- **Lightning address:** `cryptosquid@bitbox.cash`
+
 ## Signing keys
 
 ### GPG: Cryptosquid
