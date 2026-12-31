@@ -13,6 +13,13 @@ If my work is useful to you, you can support it with Bitcoin:
 - **PayNym:** [+equalspeaker60](https://paynym.rs/+equalspeaker60)
 - **Lightning address:** `cryptosquid@bitbox.cash`
 
+[`contact.asc`](contact.asc) holds these contact and donation details, signed with the GPG key below. To check it:
+
+```sh
+curl -s https://github.com/The-Cryptosquid.gpg | gpg --import
+gpg --verify contact.asc
+```
+
 ## Signing keys
 
 ### GPG: Cryptosquid
